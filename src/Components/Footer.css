@@ -1,0 +1,239 @@
+.bottom{
+    width: 100%;
+    height: 47vh;
+    background: linear-gradient(to right, #000, #000);
+    margin-top: 80px;
+    position: relative;
+}
+.fotter{
+    display: flex;
+    width: 85%;
+    margin: auto;
+    height:32vh;
+    left: 0;
+    right: 0;
+    position: relative;
+    justify-content: space-between;
+    padding: 30px 30px;
+}
+.head{
+    font-size: 30px;
+    font-weight: 700;
+    font-family: 'Lora', serif;
+    color: #caaa71; 
+    opacity: .9;
+    text-align: left;
+}
+.part1{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 15px;
+ 
+}
+.detail1{
+    width: 20%;
+    display: flex;
+    gap: 10px;
+    color:  #ffffff;
+    font-family: Yantramanav, sans-serif;
+    letter-spacing: 0.96px;
+}
+.detail2 {
+    width:30%;
+    display: flex;
+    color:  #ffffff;
+    font-family: Yantramanav, sans-serif;
+    letter-spacing: 0.56px;
+
+}
+.detail2 p {
+    width: 600px;
+    margin-left: -20px;
+}
+.follow{
+    font-size: 30px;
+    color: #caaa71;
+    margin-top: 30px;
+    font-weight: 700;
+    font-family: 'Lora', serif;
+    opacity: .9;
+}
+.social{
+    display: flex;
+    width: 25%;
+    color:  #ffffff;
+    font-size: 22px;
+}
+.part2{
+    display: flex;
+    flex-direction: column;
+    margin-left: -120px;
+    gap: 15px;
+}
+.data{
+    display: flex;
+    text-align: left;
+    color:  #ffffff;
+    gap: 10px;
+    font-weight: 100;
+    font-family: Yantramanav, sans-serif;
+    letter-spacing: 0.56px;
+}
+.part3{
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    width: 420px;
+}
+.data1{
+    display: flex;
+    width: 90%;
+    font-family: Yantramanav, sans-serif;
+    letter-spacing: 0.56px;
+    color:  #ffffff;
+    line-height: 1.5;
+    font-weight: 100;
+    text-align: left;
+}
+.inputfield{
+    display: flex;
+    gap: 10px;
+    width: 420px;
+}
+.inputfield input{
+    border: none;
+    border-radius: 7px;
+    width: 70%;
+    height: 20px;
+    color: #282828;
+    font-size: 15px;
+    background-color: #ffffff;
+    padding: 10px;
+}
+.signup{
+    color: #282828;
+    text-align: center;
+    background-color: #ffffff;
+    width: 140px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Mulish;
+}
+.line{
+    border: 1px solid #caaa71;;
+    width: 70%;
+    margin: auto;
+}
+.info{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-family: Mulish;
+    color: #ffffff;
+}
+/* Responsive in tab view */
+@media (min-width: 768px) and (max-width: 900px) {
+    .bottom{
+        width: 100%;
+        height: 460px;
+        margin-top: 180px;
+    }
+    .fotter{
+        display: flex;
+        flex-wrap: wrap; 
+        gap: 50px;
+        width: 80%;
+        height: 400px;
+        display: flex;
+        margin: auto;      
+        bottom: 80px;
+    }
+    .part1{
+        flex: 1; 
+    }
+    .part2 {
+        flex: 1; 
+    }
+    .part3{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+         width: 100%; 
+    }
+    .data1{
+        display: flex;
+        width: 90%;
+    }
+    .inputfield{
+        display: flex;
+        gap: 20px;
+        
+    }
+    .inputfield input{
+        border: none;
+        border-radius: 7px;
+        width: 65%;
+        height: 20px;   
+    }
+    .signup{
+        width: 150px;
+    }  
+    .info{
+        margin-top: -60px;
+        text-align: center;
+        width: 85%;
+        margin-left: 50px;
+    }
+}
+
+/* Responsive in mobile view */
+@media (min-width: 370px) and (max-width: 400px) {
+    .bottom{
+        width: 100%;
+        height: 800px;
+        background-color: rgb(248 242 240);
+        margin-top: 120px;
+        position: relative;
+    }
+    .fotter{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        width: 75%;
+        height: 650px;
+        display: flex;
+        margin: auto;
+        margin-left: 20px;       
+        bottom: 40px;
+    }
+    .part3{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        width: 400px;
+    }
+    .data1{
+        display: flex;
+        width: 50%;
+    }
+    .inputfield{
+        display: flex;   
+    }
+    .inputfield input{
+        border: none;
+        border-radius: 7px;
+        width: 40%;
+        height: 20px;    
+    }
+    .signup{
+        width: 100px;
+    }
+    .info{
+        margin-top:-50px;
+        width: 85%;
+        margin: auto;
+    }    
+}
